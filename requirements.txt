@@ -1,0 +1,6 @@
+langchain==0.2.14
+langchain-google-genai==1.0.9
+langgraph==0.2.14
+langchain-community==0.2.12
+pydantic==2.8.2
+python-dotenv==1.0.1

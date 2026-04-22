@@ -1,0 +1,26 @@
+{
+  "pricing": {
+    "Basic Plan": {
+      "price": "$29/month",
+      "features": ["10 videos/month", "720p resolution", "Email support (48hr response)"],
+      "best_for": "Beginners and hobby creators"
+    },
+    "Pro Plan": {
+      "price": "$79/month",
+      "features": ["Unlimited videos", "4K resolution", "AI captions", "24/7 priority support", "Custom branding", "Team collaboration"],
+      "best_for": "Professional creators and agencies"
+    }
+  },
+  "policies": {
+    "refunds": "No refunds after 7 days of purchase. Full refund available within 7 days.",
+    "support": "24/7 support is exclusively available for Pro plan members. Basic plan has email support with 48-hour response time.",
+    "free_trial": "No free trial available. However, we offer a 7-day money back guarantee.",
+    "cancellation": "You can cancel your subscription anytime. No cancellation fees."
+  },
+  "company_info": {
+    "name": "AutoStream",
+    "tagline": "Automate your video editing with AI",
+    "description": "AutoStream provides automated video editing tools for content creators, using AI to speed up workflows, add captions, and improve video quality.",
+    "supported_platforms": ["YouTube", "Instagram", "TikTok", "Twitch", "Facebook", "LinkedIn"]
+  }
+}
